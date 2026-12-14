@@ -1,0 +1,67 @@
+{
+  "OPPO_ColorOS_给长辈的玩机指南": {
+    "pattern": "oppo|coloros|长辈",
+    "group": "OPPO_ColorOS_给长辈的玩机指南"
+  },
+  "TP-LINK_WiFi6_无线路由器": {
+    "pattern": "tplink|wifi6|路由器",
+    "group": "TP-LINK_WiFi6_无线路由器"
+  },
+  "创想三维_Ender3_V3_SE_中文用户手册": {
+    "pattern": "创想|ender|3d打印",
+    "group": "创想三维_Ender3_V3_SE_中文用户手册"
+  },
+  "华为_Pura70_Ultra_HarmonyOS5_中文用户指南": {
+    "pattern": "pura|华为手机",
+    "group": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南"
+  },
+  "华为_WATCH_GT4": {
+    "pattern": "gt4|手表|watch",
+    "group": "华为_WATCH_GT4"
+  },
+  "大疆_DJI_Mic2_中文用户手册": {
+    "pattern": "mic2|麦克风|麦克風",
+    "group": "大疆_DJI_Mic2_中文用户手册"
+  },
+  "大疆_Mini_4_Pro": {
+    "pattern": "mini4|无人机|飞行器",
+    "group": "大疆_Mini_4_Pro"
+  },
+  "大疆_Osmo_Action_5_Pro": {
+    "pattern": "action|运动相机",
+    "group": "大疆_Osmo_Action_5_Pro"
+  },
+  "大疆_Osmo_Pocket_3": {
+    "pattern": "pocket|口袋相机",
+    "group": "大疆_Osmo_Pocket_3"
+  },
+  "奔图_P3300系列_中文用户指南": {
+    "pattern": "奔图|p3300|激光打印",
+    "group": "奔图_P3300系列_中文用户指南",
+    "fallback": "打印机"
+  },
+  "宇树_G1_官方手册页面图像_离线汇编": {
+    "pattern": "宇树|机器人g1|^g1(?!0)",
+    "group": "宇树_G1_官方手册页面图像_离线汇编"
+  },
+  "石头_G10S_Pro": {
+    "pattern": "石头|扫地|g10s",
+    "group": "石头_G10S_Pro"
+  },
+  "美的_MB-FB40E551_智能电饭煲": {
+    "pattern": "美的|电饭|fb40",
+    "group": "美的_MB-FB40E551_智能电饭煲"
+  },
+  "联想_ThinkPad_X1_Carbon_Gen12": {
+    "pattern": "thinkpad|联想|笔记本|x1carbon",
+    "group": "联想_ThinkPad_X1_Carbon_Gen12"
+  },
+  "问界_M9_智能座舱与车辆操作_官方手册章节摘录": {
+    "pattern": "问界|m9",
+    "group": "M9"
+  },
+  "问界_M9_辅助驾驶与泊车_官方手册章节摘录": {
+    "pattern": "问界|m9",
+    "group": "M9"
+  }
+}

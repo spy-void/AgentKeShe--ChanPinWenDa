@@ -1,0 +1,15 @@
+{
+  "api_port": 18766,
+  "model_port": 18765,
+  "context_size": 8192,
+  "gpu_layers": 99,
+  "model_file": "models/qwen.gguf",
+  "history_limit": 3,
+  "lexical_weight": 0.58,
+  "clarify_threshold": 0.55,
+  "ambiguity_gap": 0.045,
+  "expand_threshold": 0.72,
+  "candidates": 12,
+  "max_refs": 6,
+  "per_page": 2
+}

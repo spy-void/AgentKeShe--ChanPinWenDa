@@ -1,0 +1,25 @@
+.build/
+.ruff_cache/
+__pycache__/
+*.pyc
+var/
+delivery/
+runtime/
+vulkan/
+models/
+data/
+node_modules/
+.env
+
+# Never publish local manuals, derived evidence or distribution archives.
+*.pdf
+*.faiss
+*.gguf
+*.onnx
+*.zip
+*.log
+*.pid
+*.part
+docs/evidence/
+docs/资源清单.json
+.env.*

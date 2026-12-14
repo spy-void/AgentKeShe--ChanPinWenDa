@@ -1,0 +1,1163 @@
+{
+  "results": [
+    {
+      "q": "石头G10S Pro怎么连接手机APP？",
+      "seconds": 2.63,
+      "refs": [
+        {
+          "book": "石头_G10S_Pro",
+          "page": 11,
+          "score": 1.34
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 12,
+          "score": 0.93
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 10,
+          "score": 0.888
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 2,
+          "score": 0.87
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 22,
+          "score": 0.852
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 9,
+          "score": 0.833
+        }
+      ],
+      "book": "石头_G10S_Pro"
+    },
+    {
+      "q": "如果一直连不上，怎样重置它的网络？",
+      "seconds": 3.22,
+      "refs": [
+        {
+          "book": "石头_G10S_Pro",
+          "page": 21,
+          "score": 0.75
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 11,
+          "score": 0.672
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 12,
+          "score": 0.654
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 21,
+          "score": 0.608
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 9,
+          "score": 0.577
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 22,
+          "score": 0.573
+        }
+      ],
+      "book": "石头_G10S_Pro"
+    },
+    {
+      "q": "支持5GHz吗？",
+      "seconds": 2.6,
+      "refs": [
+        {
+          "book": "石头_G10S_Pro",
+          "page": 11,
+          "score": 1.225
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 21,
+          "score": 0.587
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 3,
+          "score": 0.565
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 21,
+          "score": 0.527
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 5,
+          "score": 0.521
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 10,
+          "score": 0.512
+        }
+      ],
+      "book": "石头_G10S_Pro"
+    },
+    {
+      "q": "宇树G1的灵巧手总共有多少自由度？",
+      "seconds": 1.83,
+      "refs": [
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 8,
+          "score": 0.988
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 7,
+          "score": 0.767
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 5,
+          "score": 0.659
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 6,
+          "score": 0.602
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 27,
+          "score": 0.435
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 4,
+          "score": 0.434
+        }
+      ],
+      "book": "宇树_G1_官方手册页面图像_离线汇编"
+    },
+    {
+      "q": "美的电饭煲如何预约煮饭？",
+      "seconds": 3.41,
+      "refs": [
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 4,
+          "score": 1.379
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 3,
+          "score": 1.357
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 2,
+          "score": 0.897
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 11,
+          "score": 0.853
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 5,
+          "score": 0.85
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 8,
+          "score": 0.782
+        }
+      ],
+      "book": "美的_MB-FB40E551_智能电饭煲"
+    },
+    {
+      "q": "大疆Pocket 3怎样开启美颜？",
+      "seconds": 2.75,
+      "refs": [
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 19,
+          "score": 1.272
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 33,
+          "score": 1.237
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 19,
+          "score": 1.176
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 36,
+          "score": 1.056
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 34,
+          "score": 0.929
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 18,
+          "score": 0.896
+        }
+      ],
+      "book": "大疆_Osmo_Pocket_3"
+    },
+    {
+      "q": "那怎么关掉？",
+      "seconds": 2.63,
+      "refs": [
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 33,
+          "score": 1.012
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 19,
+          "score": 0.866
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 19,
+          "score": 0.759
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 36,
+          "score": 0.671
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 34,
+          "score": 0.625
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 18,
+          "score": 0.599
+        }
+      ],
+      "book": "大疆_Osmo_Pocket_3"
+    },
+    {
+      "q": "TP-Link路由器怎么修改管理员密码？",
+      "seconds": 3.17,
+      "refs": [
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 77,
+          "score": 1.331
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 10,
+          "score": 0.98
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 5,
+          "score": 0.961
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 50,
+          "score": 0.951
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 4,
+          "score": 0.904
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 78,
+          "score": 0.821
+        }
+      ],
+      "book": "TP-LINK_WiFi6_无线路由器"
+    },
+    {
+      "q": "联想ThinkPad的保修期是否长达100年？",
+      "seconds": 4.7,
+      "refs": [
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 115,
+          "score": 0.605
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 115,
+          "score": 0.595
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 116,
+          "score": 0.584
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 7,
+          "score": 0.584
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 104,
+          "score": 0.583
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 100,
+          "score": 0.575
+        }
+      ],
+      "book": "联想_ThinkPad_X1_Carbon_Gen12"
+    },
+    {
+      "q": "怎么设置？",
+      "seconds": 0.02,
+      "refs": [],
+      "book": ""
+    }
+  ],
+  "samples": [
+    {
+      "q": "如何把字体调大",
+      "seconds": 1.65,
+      "refs": [
+        {
+          "book": "OPPO_ColorOS_给长辈的玩机指南",
+          "page": 4,
+          "score": 0.984
+        },
+        {
+          "book": "OPPO_ColorOS_给长辈的玩机指南",
+          "page": 3,
+          "score": 0.952
+        },
+        {
+          "book": "OPPO_ColorOS_给长辈的玩机指南",
+          "page": 4,
+          "score": 0.865
+        },
+        {
+          "book": "OPPO_ColorOS_给长辈的玩机指南",
+          "page": 3,
+          "score": 0.839
+        },
+        {
+          "book": "OPPO_ColorOS_给长辈的玩机指南",
+          "page": 2,
+          "score": 0.545
+        },
+        {
+          "book": "OPPO_ColorOS_给长辈的玩机指南",
+          "page": 16,
+          "score": 0.539
+        }
+      ],
+      "book": "OPPO_ColorOS_给长辈的玩机指南"
+    },
+    {
+      "q": "访客上网怎么配置",
+      "seconds": 2.49,
+      "refs": [
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 4,
+          "score": 1.184
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 35,
+          "score": 1.08
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 65,
+          "score": 1.077
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 3,
+          "score": 0.98
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 15,
+          "score": 0.962
+        },
+        {
+          "book": "TP-LINK_WiFi6_无线路由器",
+          "page": 3,
+          "score": 0.925
+        }
+      ],
+      "book": "TP-LINK_WiFi6_无线路由器"
+    },
+    {
+      "q": "如何自动调平",
+      "seconds": 1.36,
+      "refs": [
+        {
+          "book": "创想三维_Ender3_V3_SE_中文用户手册",
+          "page": 15,
+          "score": 1.391
+        },
+        {
+          "book": "创想三维_Ender3_V3_SE_中文用户手册",
+          "page": 25,
+          "score": 1.193
+        },
+        {
+          "book": "创想三维_Ender3_V3_SE_中文用户手册",
+          "page": 13,
+          "score": 1.006
+        },
+        {
+          "book": "创想三维_Ender3_V3_SE_中文用户手册",
+          "page": 20,
+          "score": 0.883
+        },
+        {
+          "book": "创想三维_Ender3_V3_SE_中文用户手册",
+          "page": 4,
+          "score": 0.821
+        },
+        {
+          "book": "创想三维_Ender3_V3_SE_中文用户手册",
+          "page": 14,
+          "score": 0.549
+        }
+      ],
+      "book": "创想三维_Ender3_V3_SE_中文用户手册"
+    },
+    {
+      "q": "怎么拍慢动作视频",
+      "seconds": 6.44,
+      "refs": [
+        {
+          "book": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南",
+          "page": 68,
+          "score": 1.499
+        },
+        {
+          "book": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南",
+          "page": 68,
+          "score": 1.295
+        },
+        {
+          "book": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南",
+          "page": 69,
+          "score": 1.218
+        },
+        {
+          "book": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南",
+          "page": 3,
+          "score": 0.994
+        },
+        {
+          "book": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南",
+          "page": 69,
+          "score": 0.748
+        },
+        {
+          "book": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南",
+          "page": 70,
+          "score": 0.692
+        }
+      ],
+      "book": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南"
+    },
+    {
+      "q": "怎么监测睡眠",
+      "seconds": 2.83,
+      "refs": [
+        {
+          "book": "华为_WATCH_GT4",
+          "page": 28,
+          "score": 1.348
+        },
+        {
+          "book": "华为_WATCH_GT4",
+          "page": 1,
+          "score": 1.052
+        },
+        {
+          "book": "华为_WATCH_GT4",
+          "page": 28,
+          "score": 1.017
+        },
+        {
+          "book": "华为_WATCH_GT4",
+          "page": 29,
+          "score": 1.004
+        },
+        {
+          "book": "华为_WATCH_GT4",
+          "page": 26,
+          "score": 0.98
+        },
+        {
+          "book": "华为_WATCH_GT4",
+          "page": 26,
+          "score": 0.974
+        }
+      ],
+      "book": "华为_WATCH_GT4"
+    },
+    {
+      "q": "发射器怎么单独录音",
+      "seconds": 1.94,
+      "refs": [
+        {
+          "book": "大疆_DJI_Mic2_中文用户手册",
+          "page": 23,
+          "score": 1.195
+        },
+        {
+          "book": "大疆_DJI_Mic2_中文用户手册",
+          "page": 19,
+          "score": 1.114
+        },
+        {
+          "book": "大疆_DJI_Mic2_中文用户手册",
+          "page": 17,
+          "score": 1.106
+        },
+        {
+          "book": "大疆_DJI_Mic2_中文用户手册",
+          "page": 5,
+          "score": 1.084
+        },
+        {
+          "book": "大疆_DJI_Mic2_中文用户手册",
+          "page": 5,
+          "score": 1.078
+        },
+        {
+          "book": "大疆_DJI_Mic2_中文用户手册",
+          "page": 19,
+          "score": 1.077
+        }
+      ],
+      "book": "大疆_DJI_Mic2_中文用户手册"
+    },
+    {
+      "q": "如何更换螺旋桨",
+      "seconds": 3.86,
+      "refs": [
+        {
+          "book": "大疆_Mini_4_Pro",
+          "page": 58,
+          "score": 1.483
+        },
+        {
+          "book": "大疆_Mini_4_Pro",
+          "page": 58,
+          "score": 1.439
+        },
+        {
+          "book": "大疆_Mini_4_Pro",
+          "page": 57,
+          "score": 1.175
+        },
+        {
+          "book": "大疆_Mini_4_Pro",
+          "page": 57,
+          "score": 1.015
+        },
+        {
+          "book": "大疆_Mini_4_Pro",
+          "page": 15,
+          "score": 0.984
+        },
+        {
+          "book": "大疆_Mini_4_Pro",
+          "page": 6,
+          "score": 0.966
+        }
+      ],
+      "book": "大疆_Mini_4_Pro"
+    },
+    {
+      "q": "怎么用语音控制",
+      "seconds": 3.08,
+      "refs": [
+        {
+          "book": "大疆_Osmo_Action_5_Pro",
+          "page": 22,
+          "score": 1.162
+        },
+        {
+          "book": "大疆_Osmo_Action_5_Pro",
+          "page": 21,
+          "score": 1.076
+        },
+        {
+          "book": "大疆_Osmo_Action_5_Pro",
+          "page": 5,
+          "score": 1.073
+        },
+        {
+          "book": "大疆_Osmo_Action_5_Pro",
+          "page": 5,
+          "score": 0.654
+        },
+        {
+          "book": "大疆_Osmo_Action_5_Pro",
+          "page": 23,
+          "score": 0.6
+        },
+        {
+          "book": "大疆_Osmo_Action_5_Pro",
+          "page": 17,
+          "score": 0.582
+        }
+      ],
+      "book": "大疆_Osmo_Action_5_Pro"
+    },
+    {
+      "q": "怎样打开美颜",
+      "seconds": 2.37,
+      "refs": [
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 19,
+          "score": 1.132
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 33,
+          "score": 1.109
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 36,
+          "score": 1.023
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 19,
+          "score": 0.995
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 34,
+          "score": 0.891
+        },
+        {
+          "book": "大疆_Osmo_Pocket_3",
+          "page": 18,
+          "score": 0.887
+        }
+      ],
+      "book": "大疆_Osmo_Pocket_3"
+    },
+    {
+      "q": "卡纸怎么处理",
+      "seconds": 3.11,
+      "refs": [
+        {
+          "book": "奔图_P3300系列_中文用户指南",
+          "page": 102,
+          "score": 1.434
+        },
+        {
+          "book": "奔图_P3300系列_中文用户指南",
+          "page": 111,
+          "score": 1.306
+        },
+        {
+          "book": "奔图_P3300系列_中文用户指南",
+          "page": 104,
+          "score": 1.156
+        },
+        {
+          "book": "奔图_P3300系列_中文用户指南",
+          "page": 103,
+          "score": 1.127
+        },
+        {
+          "book": "奔图_P3300系列_中文用户指南",
+          "page": 105,
+          "score": 1.124
+        },
+        {
+          "book": "奔图_P3300系列_中文用户指南",
+          "page": 27,
+          "score": 1.115
+        }
+      ],
+      "book": "奔图_P3300系列_中文用户指南"
+    },
+    {
+      "q": "灵巧手有几个自由度",
+      "seconds": 2.15,
+      "refs": [
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 8,
+          "score": 1.27
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 7,
+          "score": 1.012
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 5,
+          "score": 0.836
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 6,
+          "score": 0.779
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 4,
+          "score": 0.509
+        },
+        {
+          "book": "宇树_G1_官方手册页面图像_离线汇编",
+          "page": 17,
+          "score": 0.502
+        }
+      ],
+      "book": "宇树_G1_官方手册页面图像_离线汇编"
+    },
+    {
+      "q": "如何清洗滤网",
+      "seconds": 2.52,
+      "refs": [
+        {
+          "book": "石头_G10S_Pro",
+          "page": 15,
+          "score": 1.329
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 13,
+          "score": 1.329
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 7,
+          "score": 1.18
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 17,
+          "score": 1.17
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 16,
+          "score": 1.102
+        },
+        {
+          "book": "石头_G10S_Pro",
+          "page": 17,
+          "score": 1.031
+        }
+      ],
+      "book": "石头_G10S_Pro"
+    },
+    {
+      "q": "预约煮饭怎么设置",
+      "seconds": 5.07,
+      "refs": [
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 3,
+          "score": 1.428
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 4,
+          "score": 1.402
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 2,
+          "score": 0.963
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 5,
+          "score": 0.889
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 11,
+          "score": 0.856
+        },
+        {
+          "book": "美的_MB-FB40E551_智能电饭煲",
+          "page": 8,
+          "score": 0.827
+        }
+      ],
+      "book": "美的_MB-FB40E551_智能电饭煲"
+    },
+    {
+      "q": "怎么进入BIOS",
+      "seconds": 2.13,
+      "refs": [
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 61,
+          "score": 1.453
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 62,
+          "score": 1.339
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 61,
+          "score": 1.303
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 56,
+          "score": 1.27
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 94,
+          "score": 1.266
+        },
+        {
+          "book": "联想_ThinkPad_X1_Carbon_Gen12",
+          "page": 5,
+          "score": 1.249
+        }
+      ],
+      "book": "联想_ThinkPad_X1_Carbon_Gen12"
+    },
+    {
+      "q": "如何使用座椅按摩",
+      "seconds": 3.59,
+      "refs": [
+        {
+          "book": "问界_M9_智能座舱与车辆操作_官方手册章节摘录",
+          "page": 54,
+          "score": 1.284
+        },
+        {
+          "book": "问界_M9_智能座舱与车辆操作_官方手册章节摘录",
+          "page": 57,
+          "score": 1.258
+        },
+        {
+          "book": "问界_M9_智能座舱与车辆操作_官方手册章节摘录",
+          "page": 57,
+          "score": 1.222
+        },
+        {
+          "book": "问界_M9_智能座舱与车辆操作_官方手册章节摘录",
+          "page": 54,
+          "score": 1.171
+        },
+        {
+          "book": "问界_M9_智能座舱与车辆操作_官方手册章节摘录",
+          "page": 50,
+          "score": 1.037
+        },
+        {
+          "book": "问界_M9_智能座舱与车辆操作_官方手册章节摘录",
+          "page": 51,
+          "score": 0.989
+        }
+      ],
+      "book": "问界_M9_智能座舱与车辆操作_官方手册章节摘录"
+    },
+    {
+      "q": "怎么自动泊车",
+      "seconds": 6.37,
+      "refs": [
+        {
+          "book": "问界_M9_辅助驾驶与泊车_官方手册章节摘录",
+          "page": 122,
+          "score": 1.339
+        },
+        {
+          "book": "问界_M9_辅助驾驶与泊车_官方手册章节摘录",
+          "page": 113,
+          "score": 1.263
+        },
+        {
+          "book": "问界_M9_辅助驾驶与泊车_官方手册章节摘录",
+          "page": 117,
+          "score": 1.207
+        },
+        {
+          "book": "问界_M9_辅助驾驶与泊车_官方手册章节摘录",
+          "page": 129,
+          "score": 1.175
+        },
+        {
+          "book": "问界_M9_辅助驾驶与泊车_官方手册章节摘录",
+          "page": 54,
+          "score": 1.172
+        },
+        {
+          "book": "问界_M9_辅助驾驶与泊车_官方手册章节摘录",
+          "page": 54,
+          "score": 1.17
+        }
+      ],
+      "book": "问界_M9_辅助驾驶与泊车_官方手册章节摘录"
+    }
+  ],
+  "retrieval": [
+    {
+      "book": "OPPO_ColorOS_给长辈的玩机指南",
+      "question": "如何把字体调大",
+      "term": "字体",
+      "rank": 2,
+      "pages": [
+        4,
+        3,
+        4,
+        3,
+        2,
+        16
+      ]
+    },
+    {
+      "book": "TP-LINK_WiFi6_无线路由器",
+      "question": "访客上网怎么配置",
+      "term": "访客",
+      "rank": 3,
+      "pages": [
+        4,
+        65,
+        35,
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "book": "创想三维_Ender3_V3_SE_中文用户手册",
+      "question": "如何自动调平",
+      "term": "调平",
+      "rank": 1,
+      "pages": [
+        15,
+        25,
+        13,
+        20,
+        4,
+        14
+      ]
+    },
+    {
+      "book": "华为_Pura70_Ultra_HarmonyOS5_中文用户指南",
+      "question": "怎么拍慢动作视频",
+      "term": "慢动作",
+      "rank": 1,
+      "pages": [
+        68,
+        68,
+        69,
+        3,
+        69,
+        78
+      ]
+    },
+    {
+      "book": "华为_WATCH_GT4",
+      "question": "怎么监测睡眠",
+      "term": "睡眠",
+      "rank": 1,
+      "pages": [
+        28,
+        1,
+        28,
+        29,
+        26,
+        26
+      ]
+    },
+    {
+      "book": "大疆_DJI_Mic2_中文用户手册",
+      "question": "发射器怎么单独录音",
+      "term": "录音",
+      "rank": 1,
+      "pages": [
+        23,
+        19,
+        17,
+        5,
+        5,
+        19
+      ]
+    },
+    {
+      "book": "大疆_Mini_4_Pro",
+      "question": "如何更换螺旋桨",
+      "term": "螺旋桨",
+      "rank": 1,
+      "pages": [
+        58,
+        58,
+        57,
+        57,
+        15,
+        6
+      ]
+    },
+    {
+      "book": "大疆_Osmo_Action_5_Pro",
+      "question": "怎么用语音控制",
+      "term": "语音",
+      "rank": 1,
+      "pages": [
+        22,
+        21,
+        5,
+        5,
+        23,
+        21
+      ]
+    },
+    {
+      "book": "大疆_Osmo_Pocket_3",
+      "question": "怎样打开美颜",
+      "term": "美颜",
+      "rank": 1,
+      "pages": [
+        19,
+        33,
+        36,
+        19,
+        34,
+        18
+      ]
+    },
+    {
+      "book": "奔图_P3300系列_中文用户指南",
+      "question": "卡纸怎么处理",
+      "term": "卡纸",
+      "rank": 1,
+      "pages": [
+        102,
+        111,
+        104,
+        103,
+        105,
+        27
+      ]
+    },
+    {
+      "book": "宇树_G1_官方手册页面图像_离线汇编",
+      "question": "灵巧手有几个自由度",
+      "term": "自由度",
+      "rank": 1,
+      "pages": [
+        8,
+        7,
+        5,
+        6,
+        4,
+        17
+      ]
+    },
+    {
+      "book": "石头_G10S_Pro",
+      "question": "如何清洗滤网",
+      "term": "滤网",
+      "rank": 1,
+      "pages": [
+        15,
+        13,
+        7,
+        17,
+        16,
+        17
+      ]
+    },
+    {
+      "book": "美的_MB-FB40E551_智能电饭煲",
+      "question": "预约煮饭怎么设置",
+      "term": "预约",
+      "rank": 1,
+      "pages": [
+        3,
+        4,
+        2,
+        11,
+        5,
+        8
+      ]
+    },
+    {
+      "book": "联想_ThinkPad_X1_Carbon_Gen12",
+      "question": "怎么进入BIOS",
+      "term": "BIOS",
+      "rank": 1,
+      "pages": [
+        61,
+        62,
+        61,
+        56,
+        94,
+        61
+      ]
+    },
+    {
+      "book": "问界_M9_智能座舱与车辆操作_官方手册章节摘录",
+      "question": "如何使用座椅按摩",
+      "term": "按摩",
+      "rank": 1,
+      "pages": [
+        54,
+        57,
+        57,
+        54,
+        50,
+        57
+      ]
+    },
+    {
+      "book": "问界_M9_辅助驾驶与泊车_官方手册章节摘录",
+      "question": "怎么自动泊车",
+      "term": "泊车",
+      "rank": 1,
+      "pages": [
+        122,
+        113,
+        54,
+        54,
+        48,
+        117
+      ]
+    }
+  ]
+}

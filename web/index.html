@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Atlas · 手册问答</title>
+  <link rel="stylesheet" href="/style.css" />
+  <aside id="side">
+    <h2>◩ Atlas <small>手册助手</small></h2>
+    <button id="fresh">＋　新建会话</button><small>最近会话</small>
+    <div id="sessions"></div>
+    <hr style="opacity: 0.15" />
+    <button id="remove">删除当前会话</button><small id="stats"></small>
+  </aside>
+  <main>
+    <header>
+      <button id="menu">☰</button
+      ><select id="product">
+        <option value="">自动识别产品</option></select
+      ><small id="state">正在检查模型</small>
+    </header>
+    <div id="feed"><div class="wrap" id="list"></div></div>
+    <footer class="wrap">
+      <form id="form">
+        <textarea
+          id="q"
+          maxlength="500"
+          rows="2"
+          placeholder="输入问题，也可以接着上一轮追问…"
+          required
+        ></textarea
+        ><button id="send">发送 ↑</button>
+      </form>
+      <small
+        >本机推理 · Enter 发送，Shift + Enter 换行 · 关键操作请核对原页</small
+      >
+    </footer>
+  </main>
+  <dialog id="zoom">
+    <button onclick="this.parentElement.close()">关闭 ×</button
+    ><img
+      alt="手册原页"
+      onclick="this.style.width=this.style.width==='160%'?'100%':'160%'"
+    />
+  </dialog>
+  <script src="/app.js"></script>
+</html>

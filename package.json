@@ -1,0 +1,12 @@
+{
+  "name": "atlas-manual-assistant",
+  "private": true,
+  "scripts": {
+    "diagram": "node scripts/diagrams.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1",
+    "mermaid": "11.12.2"
+  }
+}
